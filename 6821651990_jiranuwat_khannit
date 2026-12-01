@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ใบวางบิล</title>
+</head>
+<body>
+    <header>
+        <div>
+          <strong>&lt;ชื่อบริษัทของคุณ&gt; (สำนักงานใหญ่)</strong><br>
+          999 หมู่ 999 ถ.สาทร 999 แขวงสีลม เขตบางรัก กรุงเทพมหานคร 10500<br>
+          โทร 0912345678 อีเมล seller@email.com<br>
+          เลขประจำตัวผู้เสียภาษี 1234567890999
+        </div>
+        <br>
+        <div>
+          <h1>ใบวางบิล</h1>
+          <p>Billing Note</p>
+          <strong>ต้นฉบับ</strong>
+        </div>
+      </header>
+    
+      <hr>
+    
+      <!-- ส่วนฟอร์มกรอกข้อมูล -->
+      <form action="#" method="post">
+        
+        <!-- ข้อมูลลูกค้าและเอกสาร -->
+        <div>
+          <label for="customer_name">ชื่อลูกค้า *</label>
+          <select id="customer_name" name="customer_name" required>
+            <option value="">&lt;ชื่อลูกค้า&gt;</option>
+          </select>
+    
+          <label for="country">ประเทศ</label>
+          <select id="country" name="country" disabled>
+            <option value="TH" selected>ไทย</option>
+          </select>
+    
+          <label for="address_structure">โครงสร้างที่อยู่</label>
+          <input type="checkbox" id="address_structure" name="address_structure" checked> เปิด
+    
+          <label for="doc_number">เลขที่ *</label>
+          <input type="text" id="doc_number" name="doc_number" value="" required>
+        </div>
+        <br>
+    
+        <!-- ข้อมูลที่อยู่ (บรรทัดที่ 1) และวันที่ -->
+        <div>
+          <label for="building_no">อาคารเลขที่ *</label>
+          <input type="text" id="building_no" name="building_no" value="" required>
+    
+          <label for="address">ที่อยู่</label>
+          <input type="text" id="address" name="address" value="">
+    
+          <label for="street">ถนน</label>
+          <input type="text" id="street" name="" value="">
+    
+          <label for="doc_date">วันที่ *</label>
+          <input type="date" id="doc_date" name="doc_date" value="" required>
+        </div>
+        <br>
+    
+        <!-- ข้อมูลที่อยู่ (บรรทัดที่ 2) และภาษา -->
+        <div>
+          <label for="province">จังหวัด *</label>
+          <select id="province" name="province" required>
+            <option value="" selected>กรุงเทพมหานคร</option>
+          </select>
+    
+          <label for="district">อำเภอ *</label>
+          <select id="district" name="district" required>
+            <option value="bangrak" selected>บางรัก</option>
+          </select>
+    
+          <label for="subdistrict">ตำบล *</label>
+          <select id="subdistrict" name="subdistrict" required>
+            <option value="silom" selected>สีลม</option>
+          </select>
+    
+          <label for="zipcode">รหัสไปรษณีย์ *</label>
+          <input type="text" id="zipcode" name="zipcode" value="" required>
+    
+          <label for="english_lang">ภาษาอังกฤษ</label>
+          <input type="checkbox" id="english_lang" name="english_lang"> ปิด
+        </div>
+        <br>
+    
+        <!-- ข้อมูลผู้เสียภาษี -->
+        <div>
+          <label for="tax_type">ประเภทผู้เสียภาษี *</label>
+          <select id="tax_type" name="tax_type" required>
+            <option value="id_card" selected>เลขประจำตัวประชาชน</option>
+            <option value="tax_id">เลขประจำตัวผู้เสียภาษี</option>
+          </select>
+    
+          <label for="tax_id">เลขที่ *</label>
+          <input type="text" id="tax_id" name="tax_id" value="" required>
+        </div>
+        <br>
+    
+        <!-- ข้อมูลผู้ติดต่อ และวันครบกำหนด -->
+        <div>
+          <label for="contact_person">ผู้ติดต่อ</label>
+          <input type="text" id="contact_person" name="contact_person" placeholder="&lt;ชื่อผู้ติดต่อ&gt;">
+    
+          <label for="due_date">ครบกำหนดชำระเงิน</label>
+          <input type="date" id="due_date" name="due_date">
+        </div>
+        <br>
+    
+        <!-- ข้อมูลติดต่อเพิ่มเติม และอ้างอิง -->
+        <div>
+          <label for="phone">โทร</label>
+          <input type="tel" id="phone" name="phone" value="">
+    
+          <label for="email">อีเมล</label>
+          <input type="email" id="email" name="email" value="">
+    
+          <label for="include_vat">ราคารวมภาษีมูลค่าเพิ่ม</label>
+          <input type="checkbox" id="include_vat" name="include_vat" checked> เปิด
+    
+          <label for="reference">อ้างอิง</label>
+          <input type="text" id="reference" name="reference">
+        </div>
+    
+      </form>
+</body>
+</html>
